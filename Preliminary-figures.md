@@ -2,7 +2,7 @@
 
 I have attached several figures that display the data from all three locations. These figures do not include node information (e.g., which node(s) were damaged) yet, but those data are soon to come. 
 
-Please not that the title of each plot informs the location and y-axis labels are raw. Although, you should be able to discern the variable if you are familiar with the data set. 
+Please note that the title of each plot informs the location and y-axis labels are raw. Although, you should be able to discern the variable if you are familiar with the data set. 
 
 # Figures 
 
