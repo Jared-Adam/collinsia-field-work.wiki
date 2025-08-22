@@ -23,3 +23,10 @@ Please note that the title of each plot informs the location and y-axis labels a
 ## Mica Creek
 
 <img width="1536" height="793" alt="2025-8-20_MC-all_variables" src="https://github.com/user-attachments/assets/b1aa5a6e-f660-4644-a03d-556957df1556" />
+
+# Some thoughts on things to examine
+* Put all three transects on one plot to examine overall gradients
+* New variables
+  * Sum all percent damage to examine how total damage varies with elevation and sun/shade
+  * Sum both edge damage types (mv and nmv) to examine how their sum varies
+  * Sum flowers and fruits for an estimate of total fecundity that assumes that all flowers eventually become fruits (which is probably pretty reasonable except for late in the season because C. parviflora appears to self so easily)
