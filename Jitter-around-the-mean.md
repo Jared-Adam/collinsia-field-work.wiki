@@ -11,3 +11,5 @@
 #### Truman Gulch 
 
 <img width="1536" height="793" alt="mc_all_mean_jitter" src="https://github.com/user-attachments/assets/15e1bf64-1f25-494a-a9e9-2eaf66c7a62b" />
+
+<img width="1920" height="992" alt="tg_mine_jitter" src="https://github.com/user-attachments/assets/95ab5b78-ff00-4ddf-859d-e2fe46ec0d10" />
