@@ -1,4 +1,13 @@
- # Here are the second round of preliminary figures
+# Here are the second round of preliminary figures
 
-## These are not based on suggestions provided 
+## Using stat_summary, I am showing the mean values with the raw data jittered 
+
+### These are not based on suggestions provided 
+
+#### Mica Creek
+
 <img width="1536" height="793" alt="mc_all_mean_jitter" src="https://github.com/user-attachments/assets/309882b5-119c-47d9-af18-51f7bb34579b" />
+
+#### Truman Gulch 
+
+<img width="1536" height="793" alt="mc_all_mean_jitter" src="https://github.com/user-attachments/assets/15e1bf64-1f25-494a-a9e9-2eaf66c7a62b" />
